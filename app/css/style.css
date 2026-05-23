@@ -1,0 +1,153 @@
+/* Make footer stick to the bottom when there's less content */
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.page-wrapper {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.content {
+  flex: 1;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items: center;
+  padding: 2rem;
+}
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #000000;
+  background-image: radial-gradient(#222 1px, transparent 1px);
+  background-size: 24px 24px;
+  color: white;
+  text-align: center;
+}
+
+.main-heading {
+  font-size: 4rem;
+  font-weight: 800;
+  color: #00f0ff;
+  margin-top: 3rem;
+  padding-bottom:50px ;
+}
+
+p {
+  font-size: 1.8rem;
+  margin: 1rem 0 2rem 0;
+  color: #ccc;
+}
+
+.card-container {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+  padding: 0 2rem;
+  margin-bottom: 4rem;
+  background-color: #000000;
+  background-image: radial-gradient(#222 1px, transparent 1px);
+}
+
+.dropdown {
+  position: relative;
+  background-color: #111c26;
+  border: 1px solid #00f0ff;
+  border-radius: 12px;
+  width: 280px;
+  padding: 1.5rem 1rem;
+  text-align: left;
+  transition: all 0.3s ease;
+}
+
+.dropdown:hover {
+  background-color: #1d2b3a;
+  transform: scale(1.03);
+}
+
+.dropdown-button {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 1.6rem;
+  font-weight: 700;
+  cursor: pointer;
+  display: block;
+  width: 100%;
+  /* width:700px; */
+  text-align: center;
+   /* display:flex;
+   flex-direction: column;
+  justify-content: center;
+  align-items: center;  */
+}
+.disappear
+{
+    font-size: 1.3rem;
+    padding-top: 30px;
+    font-weight: 400;
+    color: gray;
+}
+/* .disappear:hover
+{
+    visibility: hidden;
+} */
+.dropdown-content {
+  margin-top: 1rem;
+  display: none;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.dropdown:hover .dropdown-content {
+  display: flex;
+}
+
+.dropdown-content a {
+  color: white;
+  text-decoration: none;
+  font-size: 1rem;
+  padding: 0.5rem;
+  border-radius: 6px;
+  transition: background 0.2s ease;
+  background-color: #0e1a25;
+}
+
+.dropdown-content a:hover {
+  background-color: #172c3d;
+  color: #00f0ff;
+}
+
+footer {
+  margin-top: 4rem;
+  padding: 1rem 0;
+  border-top: 2px solid #333;
+  color: #888;
+  font-size: 0.9rem;
+}
+.dropdown {
+  background: rgba(17,24,39,0.5); /* your teal shade + transparency */
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 15px;
+  border-color: rgba(6,182,212,0.3);
+  padding: 1rem;
+  width: 280px;
+  box-shadow: 0 4px 30px rgba(6,182,212,0.2);
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+
+.dropdown:hover {
+  background: rgba(31,41,55,0.5); /* slightly less transparent on hover */
+  transform: translateY(-4px);
+  border-color: rgba(34,211,238,1.0);
+} 
